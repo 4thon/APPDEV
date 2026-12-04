@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grade Monitoring Program | Pasig Catholic College</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="seal" aria-label="PCC placeholder">PCC</div>
+      <div>
+        <span class="college">PASIG CATHOLIC COLLEGE</span>
+        <span class="team-label">TEAM INFOURMATION</span>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span id="slideCount">01 / 08</span>
+      <button class="icon-btn" id="fullscreenBtn" title="Toggle fullscreen" aria-label="Toggle fullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="presentation" aria-live="polite">
+    <section class="slide active" data-title="Title">
+      <div class="eyebrow">PASIG CATHOLIC COLLEGE · CLASS ACTIVITY</div>
+      <div class="title-layout">
+        <div>
+          <div class="title-mark">IPO</div>
+          <h1>Grade<br><em>Monitoring</em><br>Program</h1>
+          <p class="lead">Understanding how information goes in, gets processed, and comes out.</p>
+          <div class="pill-row"><span class="pill">INPUT</span><span class="arrow">→</span><span class="pill">PROCESS</span><span class="arrow">→</span><span class="pill">OUTPUT</span></div>
+        </div>
+        <div class="title-side">
+          <div class="gold-line"></div>
+          <h3>TEAM INFOURMATION</h3>
+          <ul class="member-list">
+            <li>Antonio Miguel E. Sarmiento</li>
+            <li>Ryan Emmanuel Adobas</li>
+            <li>James Francis Mingoy</li>
+            <li>Poch Rogel Nanez</li>
+          </ul>
+          <div class="side-note">Plan the logic on paper<br>before writing code.</div>
+        </div>
+      </div>
+      <div class="slide-footer"><span>GRADE MONITORING PROGRAM</span><span>01</span></div>
+    </section>
+
+    <section class="slide" data-title="Activity Overview">
+      <div class="eyebrow">01 · ACTIVITY OVERVIEW</div>
+      <h2>Plan first.<br><em>Code later.</em></h2>
+      <p class="lead max">This activity helps students plan how a basic grade-monitoring program works on paper before writing any actual code.</p>
+      <div class="overview-grid">
+        <article class="paper-card">
+          <div class="card-number">A</div>
+          <h3>Work together</h3>
+          <p>Work with a partner or small group to map out the program's logic.</p>
+        </article>
+        <article class="paper-card">
+          <div class="card-number">B</div>
+          <h3>Follow the flow</h3>
+          <p>Identify how information goes in, gets processed, and comes out.</p>
+        </article>
+        <article class="paper-card dark-card">
+          <div class="card-number gold">C</div>
+          <h3>Use the IPO model</h3>
+          <p>Organize the program into Input, Process, and Output.</p>
+        </article>
+      </div>
+      <div class="slide-footer"><span>ACTIVITY OVERVIEW</span><span>02</span></div>
+    </section>
+
+    <section class="slide" data-title="Input">
+      <div class="eyebrow">02 · INPUT</div>
+      <div class="section-heading"><span class="section-tag burgundy">01</span><h2>Collect the <em>information</em></h2></div>
+      <p class="lead max">The Input step collects the basic details the program needs from the user.</p>
+      <div class="input-board">
+        <div class="input-source"><div class="user-icon">●</div><strong>Student / User</strong><span>Provides information</span></div>
+        <div class="flow-arrow">→</div>
+        <div class="input-fields">
+          <div class="field-row"><span>Student's Name</span><b>Text</b></div>
+          <div class="field-row"><span>Quiz Grades</span><b>Numbers</b></div>
+          <div class="field-row"><span>Exam Grades</span><b>Numbers</b></div>
+          <div class="field-row"><span>Subject Grades</span><b>Numbers</b></div>
+        </div>
+      </div>
+      <div class="note"><span class="note-icon">i</span><p>These details become the information used in the next step: processing.</p></div>
+      <div class="slide-footer"><span>INPUT · INFORMATION GOES IN</span><span>03</span></div>
+    </section>
+
+    <section class="slide" data-title="Process">
+      <div class="eyebrow">03 · PROCESS</div>
+      <h2>Calculate, then <em>decide.</em></h2>
+      <p class="lead max">The program uses the grades to calculate an average and check whether it reaches the passing mark.</p>
+      <div class="process-grid">
+        <article class="process-card">
+          <div class="step-label">STEP 01</div>
+          <h3>Compute the average</h3>
+          <div class="formula">Average = <span>Sum of grades</span><small>÷</small><span>Number of grades</span></div>
+          <p>Add all grades together, then divide by how many grades were entered.</p>
+        </article>
+        <article class="process-card">
+          <div class="step-label">STEP 02</div>
+          <h3>Check the passing mark</h3>
+          <div class="threshold"><strong>75</strong><span>Passing grade</span></div>
+          <div class="decision-row"><span class="pass">≥ 75 · Passed</span><span class="fail">&lt; 75 · Failed</span></div>
+          <p>Compare the computed average with the passing grade of 75.</p>
+        </article>
+      </div>
+      <div class="slide-footer"><span>PROCESS · WORKING ON THE INPUT</span><span>04</span></div>
+    </section>
+
+    <section class="slide" data-title="Average Example">
+      <div class="eyebrow">04 · AVERAGE CALCULATION</div>
+      <div class="section-heading"><span class="section-tag gold-bg">EX</span><h2>See how the <em>average</em> works</h2></div>
+      <p class="lead max">Illustrative example using three grades.</p>
+      <div class="calc-layout">
+        <div class="grade-stack">
+          <div class="grade-chip"><span>Quiz</span><strong>80</strong></div>
+          <div class="grade-chip"><span>Exam</span><strong>85</strong></div>
+          <div class="grade-chip"><span>Subject Grade</span><strong>90</strong></div>
+        </div>
+        <div class="calc-arrow">→</div>
+        <div class="calculation">
+          <span class="calc-label">TOTAL ÷ NUMBER OF GRADES</span>
+          <div class="math-line">(80 + 85 + 90) ÷ 3</div>
+          <div class="math-line subdued">255 ÷ 3</div>
+          <div class="result-number">85</div>
+          <span class="result-caption">FINAL AVERAGE</span>
+        </div>
+      </div>
+      <div class="pass-banner"><span class="check">✓</span><div><strong>85 is greater than or equal to 75.</strong><span>The student Passed.</span></div></div>
+      <div class="slide-footer"><span>EXAMPLE · COMPUTING THE AVERAGE</span><span>05</span></div>
+    </section>
+
+    <section class="slide" data-title="Output">
+      <div class="eyebrow">05 · OUTPUT</div>
+      <h2>Show the <em>final result.</em></h2>
+      <p class="lead max">The Output step displays the student's information and result clearly on the screen.</p>
+      <div class="output-wrap">
+        <div class="output-window">
+          <div class="window-bar"><span></span><span></span><span></span><b>GRADE MONITOR</b></div>
+          <div class="output-content">
+            <div class="output-heading">STUDENT RESULT</div>
+            <div class="output-row"><span>Student Name</span><strong>Juan Dela Cruz</strong></div>
+            <div class="output-row"><span>Final Average</span><strong>85.00</strong></div>
+            <div class="output-status">PASSED</div>
+          </div>
+        </div>
+        <div class="output-checklist">
+          <h3>Display these details</h3>
+          <p><span>✓</span> Student's Name</p>
+          <p><span>✓</span> Final Average</p>
+          <p><span>✓</span> Passed or Failed</p>
+        </div>
+      </div>
+      <div class="slide-footer"><span>OUTPUT · RESULTS COME OUT</span><span>06</span></div>
+    </section>
+
+    <section class="slide" data-title="Program Flow">
+      <div class="eyebrow">06 · PROGRAM FLOW</div>
+      <h2>Follow the steps <em>in order.</em></h2>
+      <p class="lead max">The computer follows the planned instructions from top to bottom.</p>
+      <div class="flowchart">
+        <div class="flow-node start-node">START</div>
+        <div class="down-arrow">↓</div>
+        <div class="flow-node input-node"><span>01</span> Ask for name and grades</div>
+        <div class="down-arrow">↓</div>
+        <div class="flow-node process-node"><span>02</span> Compute the average</div>
+        <div class="down-arrow">↓</div>
+        <div class="flow-node decision-node"><span>03</span> Check passing mark (75)</div>
+        <div class="down-arrow">↓</div>
+        <div class="flow-node output-node"><span>04</span> Display final answer</div>
+        <div class="down-arrow">↓</div>
+        <div class="flow-node end-node">END</div>
+      </div>
+      <div class="slide-footer"><span>PROGRAM FLOW · TOP TO BOTTOM</span><span>07</span></div>
+    </section>
+
+    <section class="slide" data-title="Conclusion">
+      <div class="eyebrow">07 · CONCLUSION</div>
+      <div class="conclusion-layout">
+        <div>
+          <div class="title-mark">IPO</div>
+          <h2>Good logic<br>comes <em>first.</em></h2>
+          <p class="lead">Planning with Input, Process, and Output helps students understand the program before writing code.</p>
+          <div class="pill-row"><span class="pill">INPUT</span><span class="arrow">→</span><span class="pill">PROCESS</span><span class="arrow">→</span><span class="pill">OUTPUT</span></div>
+        </div>
+        <div class="takeaways">
+          <h3>Remember</h3>
+          <p><b>01</b> Collect the correct information.</p>
+          <p><b>02</b> Process the grades accurately.</p>
+          <p><b>03</b> Make the correct decision.</p>
+          <p><b>04</b> Display the result clearly.</p>
+        </div>
+      </div>
+      <div class="thank-you">THANK YOU <span>·</span> TEAM INFOURMATION</div>
+      <div class="slide-footer"><span>PASIG CATHOLIC COLLEGE</span><span>08</span></div>
+    </section>
+  </main>
+
+  <nav class="controls" aria-label="Presentation controls">
+    <button id="prevBtn" class="nav-btn" disabled>← <span>Previous</span></button>
+    <div class="dots" id="dots" aria-label="Slide navigation"></div>
+    <button id="nextBtn" class="nav-btn primary">Next <span>→</span></button>
+  </nav>
+  <script src="js/script.js"></script>
+</body>
+</html>
